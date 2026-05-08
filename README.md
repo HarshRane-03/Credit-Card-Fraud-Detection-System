@@ -3,6 +3,10 @@
 A production-grade Machine Learning ecosystem designed to identify fraudulent transactions in real-time. This project demonstrates a full MLOps lifecycle, from handling extreme class imbalance to deploying a decoupled API and a reactive dashboard.
 
 ---
+## 🌐 Live Demo
+**Click the button below to try the app live in your browser:**
+
+[![Streamlit App]([https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://credit-card-fraud-detection-system-r7prm9ypf8mf39grrayapb.streamlit.app/](https://credit-card-fraud-detection-system-r7prm9ypf8mf39grrayapb.streamlit.app/ )
 
 ## 📋 Business Problem
 Credit card fraud costs the industry billions annually. The challenge lies in the **extreme class imbalance**: legitimate transactions outnumber fraudulent ones by 99.8%. This project builds a model that doesn't just look for patterns, but specifically learns to identify the "needle in the haystack" using advanced sampling and ensemble methods.
