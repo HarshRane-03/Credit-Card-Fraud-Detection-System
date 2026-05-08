@@ -5,6 +5,7 @@ A production-grade Machine Learning ecosystem designed to identify fraudulent tr
 ---
 ## 🌐 Live Demo
 https://credit-card-fraud-detection-system-r7prm9ypf8mf39grrayapb.streamlit.app/
+---
 
 ## 📋 Business Problem
 Credit card fraud costs the industry billions annually. The challenge lies in the **extreme class imbalance**: legitimate transactions outnumber fraudulent ones by 99.8%. This project builds a model that doesn't just look for patterns, but specifically learns to identify the "needle in the haystack" using advanced sampling and ensemble methods.
@@ -39,6 +40,12 @@ Credit card fraud costs the industry billions annually. The challenge lies in th
 
 ## Data Source:
 Due to file size limits, the raw data is not hosted here. Please download creditcard.csv from Kaggle and place it in the project root folder.
+## ⚙️ Technical Decisions: Why `demo_data.csv`?
+In the local version of this project, the model interacts with the full `creditcard.csv` dataset (284,000+ rows, ~150MB). However, for the **Live Cloud Deployment**, I implemented a `demo_data.csv` strategy for the following reasons:
+1. **Storage Optimization:** GitHub has a 100MB file limit. By using a curated subset, the repository remains lightweight and easy to clone.
+2. **Memory Efficiency:** Streamlit Community Cloud has limited RAM. Loading a 150MB file into memory for every user session can lead to slow performance or application crashes.
+3. **Balanced Representation:** The demo file was specifically sampled to include a 50/50 split of Fraudulent and Legitimate cases. This ensures that the "Random Sample" buttons always provide a meaningful test case for the user, regardless of how rare fraud is in the original dataset.
+4. **Latency Reduction:** Smaller files mean faster `pd.read_csv` operations, providing a "snappy" and responsive user experience during live demos.
 
 ## 🚦 How to Run the System
 You will need two separate terminal windows open at the same time:
