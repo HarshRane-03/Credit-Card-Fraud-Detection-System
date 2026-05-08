@@ -16,7 +16,7 @@ def load_model_assets():
 
 @st.cache_data
 def load_demo_data():
-    df = pd.read_csv('creditcard.csv')
+    df = pd.read_csv('demo_data.csv')
     return df[df['Class'] == 0], df[df['Class'] == 1]
 
 model, scaler = load_model_assets()
