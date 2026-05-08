@@ -40,7 +40,6 @@ with st.sidebar:
         st.toast("Fraudulent sample loaded!")
 
     st.divider()
-    st.info("The sidebar stays pinned while you scroll through the feature inputs.")
 
 # 4. MAIN INTERFACE
 st.title("🛡️ Financial Fraud Detection System")
